@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sika Tea &amp; Wellness — Steeped in joy</title>
+    <meta name="description"
+        content="Premium loose-leaf teas, herbal blends, raw honey and wellness gifts for slower, happier moments.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a href="index.html" class="logo">Sika Tea <span>&amp;</span> Wellness</a>
+            <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+            <nav class="nav-links">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="#about">About</a>
+            </nav>
+            <button class="cart-btn" data-cart-open aria-label="Open cart">
+                Cart <span class="badge" data-cart-count>0</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <p class="eyebrow">New Ghana-inspired blends</p>
+                    <h1>Sip Well . Live Well</h1>
+                    <p class="lead">Premium loose-leaf teas, herbal blends, raw honey and wellness gifts for
+                        slower,
+                        happier moments.</p>
+                    <a href="shop.html" class="btn">Shop now</a>
+                </div>
+                <div class="hero-art" aria-hidden="true">🍵</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Bestsellers</h2>
+                <div class="grid" id="bestsellers"></div>
+            </div>
+        </section>
+
+        <section class="section features">
+            <div class="container grid3">
+                <div>
+                    <h3>Carefully sourced</h3>
+                    <p>Whole leaves and flowers, chosen for flavour and freshness.</p>
+                </div>
+                <div>
+                    <h3>Ghana-inspired blends</h3>
+                    <p>Sobolo, moringa and lemongrass, made for everyday cups.</p>
+                </div>
+                <div>
+                    <h3>Gift-ready</h3>
+                    <p>Boxed and wrapped, ready to give.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container">
+                <h2>About Sika</h2>
+                <p class="lead">Sika means money in Twi. Sika Tea & Wellness is a premium tea and wellness shop
+                    dedicated
+                    to
+                    promoting healthy living through quality teas,
+                    natural ingredients, and wellness products. Our goal is to make healthy living enjoyable,
+                    affordable, and accessible to
+                    everyone in Ghana. We bring you premium teas and natural wellness products for
+                    calmer, happier moments.</p>
+            </div>
+        </section>
+        <section class="section" id="mission">
+            <div class="container">
+                <h3>Our Mission</h3>
+                <p class="lead">To provide quality tea and wellness products that encourage healthier lifestyles while
+                    delivering
+                    excellent customer
+                    service and value for money.</p>
+            </div>
+        </section>
+        <section class="section" id="vision">
+            <div class="container">
+                <h3>Our Vision</h3>
+                <p class="lead">To become one of Ghana's most trusted and recognised tea and wellness brands, inspiring
+                    people to embrace natural
+                    products and healthy living.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p><strong>Sika Tea &amp; Wellness</strong></p>
+            <p>Location: Ashaiman, Greater Accra, Ghana</p>
+            <p>Phone: +233 55 025 5121</p>
+            <p>Email: ogyabajnr27@gmail.com</p>
+            <p>Open Monday to Friday: 7:00AM - 6:00PM, Sunday: 8:00AM - 6:00PM</p>
+            <p><a href="https://wa.me/233550255121">Order on WhatsApp</a></p>
+            <p>©️ 2026 Sika Tea &amp; Wellness</p>
+        </div>
+    </footer>
+
+    <!-- Cart drawer -->
+    <div class="overlay" data-cart-close></div>
+    <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping
+ cart">
+        <div class="cart-head">
+            <h2>Your cart</h2>
+            <button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+        </div>
+        <ul class="cart-items" id="cart-items"></ul>
+        <div class="cart-foot">
+            <div class="cart-total"><span>Total</span><strong id="cart-
+ total">GHc 0.00</strong></div>
+            <button class="btn btn-block" data-checkout>Checkout</button>
+        </div>
+    </aside>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/home.js"></script>
+</body>
+
+</html>
