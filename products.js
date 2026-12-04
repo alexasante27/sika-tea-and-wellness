@@ -28,7 +28,7 @@ const money = n => "GH₵ " + n;
 // One product card, used by both the home page and the shop page
 function cardHTML(p) {
     return `<article class="card">
-    <div class="thumb"><img src="images/${p.image}" alt="${p.name}" onerror="this.remove()"></div>
+    <div class="thumb"><img src="${p.image}" alt="${p.name}" ></div>
     <div class="card-body">
       <p class="cat">${p.category}</p>
       <h3>${p.name}</h3>
